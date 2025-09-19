@@ -1,0 +1,59 @@
+/* Estilo geral da página */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fdfdfd; 
+    text-align: center;
+    padding: 20px;
+    color: #444;
+    
+}
+
+/* Título principal */
+h1 {
+    color: #7d5fff; 
+    font-weight: 600;
+}
+
+/* Mensagem inicial de incentivo */
+.mensagem-fixa {
+    font-size: 18px;
+    font-weight: 500;
+    color: #444;
+    background-color: #e0eaff; 
+    padding: 12px 18px;
+    border-radius: 12px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+/* Caixa de entrada e botões */
+input, button {
+    padding: 12px;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* Input */
+input {
+    background-color: #fff0f5;
+    color: #444;
+}
+
+/* Botões */
+button {
+    background-color: #a8edea; 
+    color: #444;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.08);
+}
+
+button:hover {
+    background-color: #7dd3c7; 
+    transform: translateY(-2px);
+}
+
